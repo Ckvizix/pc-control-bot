@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "api/*.py": {
+      "runtime": "python3.9"
+    }
+  },
+  "routes": [
+    {
+      "src": "/webhook",
+      "dest": "/api/bot.py",
+      "methods": ["POST"]
+    },
+    {
+      "src": "/wake",
+      "dest": "/api/wake.py",
+      "methods": ["GET", "POST"]
+    }
+  ]
+}

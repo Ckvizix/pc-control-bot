@@ -1,0 +1,8 @@
+{
+  "name": "pc-control-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for PC control",
+  "scripts": {
+    "start": "python api/bot.py"
+  }
+}
